@@ -4,6 +4,8 @@
 
 脚本不依赖任何外部文件，也不会下载上游脚本，复制单个文件即可使用。
 
+原作者项目地址：https://github.com/xzhih/one-key-hidpi
+
 针对 Apple Silicon + HDMI/扩展坞等容易发生重连/枚举变化的场景，脚本做了增强：
 
 - 优先使用 EDID（包括从 ioreg 的 Metadata 中提取 EDID）来获得更稳定的 VID/PID
