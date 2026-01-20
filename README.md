@@ -1,13 +1,10 @@
 # hidpi
 
-这个仓库提供一个包装脚本 `hidpi_new.sh`，用于在 macOS 上启用/配置外接显示器的 HiDPI 分辨率。
+这个仓库只提供单文件脚本 `hidpi_new.sh`，用于在 macOS 上启用/配置外接显示器的 HiDPI 分辨率。
 
-它不会把上游项目的 `hidpi.sh` 提交到本仓库：
+脚本不依赖任何外部文件，也不会下载上游脚本，复制单个文件即可使用。
 
-- 如果同目录下找不到 `hidpi.sh`，脚本会自动从 `xzhih/one-key-hidpi` 下载官方版本到 `hidpi_upstream.sh`
-- 然后在本地派生出一个增强稳定性的脚本 `hidpi_new.derived.sh` 并执行
-
-针对 Apple Silicon + HDMI/扩展坞等容易发生重连/枚举变化的场景，派生逻辑做了增强：
+针对 Apple Silicon + HDMI/扩展坞等容易发生重连/枚举变化的场景，脚本做了增强：
 
 - 优先使用 EDID（包括从 ioreg 的 Metadata 中提取 EDID）来获得更稳定的 VID/PID
 - 启用时保留并写入真实的 `IODisplayEDID`（base64）
